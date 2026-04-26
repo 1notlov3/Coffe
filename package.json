@@ -1,0 +1,15 @@
+{
+  "name": "domodedovo-data-analyst-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Современное портфолио дата-аналитика аэропорта Домодедово",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "lint": "node scripts/lint.js",
+    "start": "vite --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}

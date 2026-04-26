@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Даниил — Data Analyst | Домодедово</title>
+    <meta
+      name="description"
+      content="Портфолио дата-аналитика аэропорта Домодедово: продуктовая и операционная аналитика, дашборды, прогнозирование и оптимизация процессов."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" data-cursor="link">
+        <span class="brand-mark"></span>
+        <span>Danil Analytics</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#expertise" data-cursor="link">Экспертиза</a>
+        <a href="#projects" data-cursor="link">Проекты</a>
+        <a href="#experience" data-cursor="link">Опыт</a>
+        <a href="#contact" data-cursor="link">Контакт</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">DOMODEDOVO AIRPORT · DATA ANALYTICS</span>
+          <h1>
+            Превращаю авиационные данные в решения, которые ускоряют аэропорт,
+            снижают потери и улучшают пассажирский опыт.
+          </h1>
+          <p class="hero-text">
+            Я — дата-аналитик, работающий с операционной, продуктовой и
+            коммерческой аналитикой в Домодедово. Строю дашборды для
+            руководителей, нахожу узкие места в наземном обслуживании, считаю
+            прогнозы потока пассажиров и превращаю сложные массивы данных в
+            понятные управленческие действия.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary magnetic" href="#projects" data-cursor="button"
+              >Смотреть кейсы</a
+            >
+            <a class="button secondary magnetic" href="#contact" data-cursor="button"
+              >Связаться</a
+            >
+          </div>
+          <ul class="hero-points">
+            <li>Realtime KPI по рейсам, багажу и SLA</li>
+            <li>Python, SQL, BI, A/B и forecasting</li>
+            <li>Фокус на эффективности процессов и выручке</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card glass">
+            <div class="hero-card-top">
+              <span class="status-pill">LIVE OPS</span>
+              <span class="status-pill muted">+14 dashboards</span>
+            </div>
+            <img
+              src="./assets/airport-analytics.svg"
+              alt="Иллюстрация аналитики аэропорта"
+            />
+          </div>
+          <div class="floating-metric metric-a glass reveal">
+            <strong>+18%</strong>
+            <span>точность прогноза потока</span>
+          </div>
+          <div class="floating-metric metric-b glass reveal">
+            <strong>-12 мин</strong>
+            <span>на turnaround рейса</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats-grid reveal">
+        <article class="glass stat-card" data-cursor="card">
+          <span class="stat-label">Операционная аналитика</span>
+          <strong>150M+</strong>
+          <p>строк событий, логов и транзакций, переведённых в actionable insights</p>
+        </article>
+        <article class="glass stat-card" data-cursor="card">
+          <span class="stat-label">BI / Dashboarding</span>
+          <strong>24/7</strong>
+          <p>мониторинг KPI терминалов, багажных линий, служб досмотра и вылета</p>
+        </article>
+        <article class="glass stat-card" data-cursor="card">
+          <span class="stat-label">Business impact</span>
+          <strong>₽ Млн</strong>
+          <p>эффект от оптимизации расписаний, ресурсов смен и точек revenue uplift</p>
+        </article>
+      </section>
+
+      <section class="section split-section" id="expertise">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Экспертиза</span>
+          <h2>Стыкую авиационные операции, аналитику продукта и data storytelling.</h2>
+        </div>
+        <div class="expertise-grid">
+          <article class="glass info-card reveal" data-cursor="card">
+            <h3>Airport operations intelligence</h3>
+            <p>
+              Анализирую punctuality, turnaround, загрузку стоек регистрации,
+              очереди на досмотре, эффективность гейтов и загрузку служб.
+            </p>
+          </article>
+          <article class="glass info-card reveal" data-cursor="card">
+            <h3>Forecasting & planning</h3>
+            <p>
+              Строю прогнозы пассажиропотока, peak-hour load и спроса на
+              сервисы, чтобы команды планировали смены и мощности заранее.
+            </p>
+          </article>
+          <article class="glass info-card reveal" data-cursor="card">
+            <h3>BI systems</h3>
+            <p>
+              Проектирую визуализации, которые понятны и C-level, и операционным
+              командам: от executive-дашбордов до детальных drill-down отчётов.
+            </p>
+          </article>
+          <article class="glass info-card reveal radar-card" data-cursor="card">
+            <img src="./assets/radar-grid.svg" alt="Radar dashboard" />
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Избранные кейсы</span>
+          <h2>Портфель решений, которые выглядят сильно и дают реальный эффект.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass reveal" data-cursor="card">
+            <div class="project-meta">
+              <span>01</span>
+              <span>Turnaround Analytics</span>
+            </div>
+            <h3>Сокращение времени разворота рейсов</h3>
+            <p>
+              Собрал единый слой данных по наземному обслуживанию, crew timing и
+              gate allocation. Выявил скрытые задержки и помог командам сократить
+              средний turnaround.
+            </p>
+            <ul>
+              <li>SQL + Python pipeline</li>
+              <li>Root-cause decomposition</li>
+              <li>Executive dashboard</li>
+            </ul>
+          </article>
+
+          <article class="project-card glass reveal" data-cursor="card">
+            <div class="project-meta">
+              <span>02</span>
+              <span>Passenger Flow</span>
+            </div>
+            <h3>Прогнозирование потока по зонам терминала</h3>
+            <p>
+              Построил модель прогноза нагрузки на регистрацию, досмотр и
+              паспортный контроль, чтобы перераспределять сотрудников до
+              появления пиковых очередей.
+            </p>
+            <ul>
+              <li>Forecasting / seasonality</li>
+              <li>SLA alerting</li>
+              <li>Scenario planning</li>
+            </ul>
+          </article>
+
+          <article class="project-card glass reveal highlight" data-cursor="card">
+            <div class="project-meta">
+              <span>03</span>
+              <span>Commercial Intelligence</span>
+            </div>
+            <h3>Аналитика revenue-точек в аэропорту</h3>
+            <p>
+              Связал пассажирские кластеры, dwell time и транзакционные данные,
+              чтобы показать, где усиливать retail mix, digital touchpoints и
+              рекламные размещения.
+            </p>
+            <ul>
+              <li>Segmentation</li>
+              <li>Funnel & cohort analytics</li>
+              <li>Revenue uplift opportunities</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="experience-layout">
+          <div class="portrait-card glass reveal">
+            <img src="./assets/data-portrait.svg" alt="Портрет аналитика" />
+          </div>
+          <div class="timeline reveal">
+            <span class="eyebrow">Опыт</span>
+            <h2>Дата-аналитик, которому доверяют сложные операционные контуры.</h2>
+            <div class="timeline-item glass" data-cursor="card">
+              <span class="timeline-date">Сейчас</span>
+              <h3>Data Analyst · Аэропорт Домодедово</h3>
+              <p>
+                Отвечаю за аналитику операционных процессов, KPI-мониторинг,
+                выявление bottleneck’ов и запуск data-driven инициатив для
+                руководителей и продуктовых команд.
+              </p>
+            </div>
+            <div class="timeline-item glass" data-cursor="card">
+              <span class="timeline-date">Core stack</span>
+              <h3>SQL · Python · Power BI · Tableau · Airflow</h3>
+              <p>
+                Автоматизирую отчётность, строю витрины, проверяю гипотезы,
+                проектирую надёжные аналитические пайплайны и визуальные системы.
+              </p>
+            </div>
+            <div class="timeline-item glass" data-cursor="card">
+              <span class="timeline-date">Подход</span>
+              <h3>От сигнала в данных — к управленческому решению</h3>
+              <p>
+                Люблю, когда аналитика не просто красивая, а меняет операционную
+                реальность: снижает задержки, ускоряет сервис, растит выручку.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quote-section reveal">
+        <div class="glass quote-card" data-cursor="card">
+          <p>
+            “Сильная аналитика в аэропорту — это не набор графиков. Это система,
+            которая заранее видит перегрузки, подсказывает лучшее решение и
+            делает хаос управляемым.”
+          </p>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card glass reveal">
+          <div>
+            <span class="eyebrow">Контакт</span>
+            <h2>Открыт к сильным проектам, консалтингу и аналитическим коллаборациям.</h2>
+          </div>
+          <a class="button primary magnetic" href="mailto:notlov777@gmail.com" data-cursor="button"
+            >Написать на почту</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
