@@ -1,0 +1,35 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="180" y1="69" x2="728" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3DFF"/>
+      <stop offset=".5" stop-color="#16D6FF"/>
+      <stop offset="1" stop-color="#00FFA3"/>
+    </linearGradient>
+    <linearGradient id="face" x1="285" y1="188" x2="594" y2="564" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE6D5"/>
+      <stop offset="1" stop-color="#BC8F76"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" rx="70" fill="#06111F"/>
+  <path d="M80 179c105-96 234-140 386-132 164 9 285 74 362 196v710H80V179Z" fill="url(#bg)" opacity=".22"/>
+  <circle cx="451" cy="356" r="185" fill="#0A1A2C"/>
+  <path d="M306 374c-46-180 35-272 150-272 107 0 182 82 150 269-16 91-82 162-150 162-69 0-128-67-150-159Z" fill="url(#face)"/>
+  <path d="M301 332c24-135 91-208 176-206 74 2 134 45 151 153-71-56-156-77-251-61-23 31-48 69-76 114Z" fill="#151323"/>
+  <path d="M343 392c30 24 61 24 91 0M485 392c28 24 59 24 91 0" stroke="#231622" stroke-width="11" stroke-linecap="round"/>
+  <path d="M435 455c14 13 31 13 48 0M402 502c36 31 78 31 121 0" stroke="#6D3D3D" stroke-width="9" stroke-linecap="round"/>
+  <path d="M217 855c24-180 112-270 264-270 143 0 229 90 258 270H217Z" fill="#10243A"/>
+  <path d="M303 855c18-96 77-144 178-144 98 0 158 48 181 144H303Z" fill="#0B1728"/>
+  <path d="M359 621l95 148 96-148" stroke="#7AF3FF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <g opacity=".95">
+    <rect x="105" y="696" width="237" height="162" rx="32" fill="#0B1D31" stroke="#16D6FF" stroke-opacity=".54"/>
+    <path d="M146 812h154M146 768h111M146 724h68" stroke="#DDFBFF" stroke-opacity=".7" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g opacity=".95">
+    <rect x="574" y="652" width="219" height="184" rx="32" fill="#0B1D31" stroke="#00FFA3" stroke-opacity=".54"/>
+    <path d="M622 789V698M670 789v-48M718 789V676M766 789v-76" stroke="#00FFA3" stroke-width="20" stroke-linecap="round"/>
+    <path d="M613 806h165" stroke="#DDFBFF" stroke-opacity=".38" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <circle cx="170" cy="267" r="39" fill="#16D6FF" opacity=".6"/>
+  <circle cx="745" cy="305" r="26" fill="#00FFA3" opacity=".68"/>
+  <circle cx="732" cy="516" r="18" fill="#FFCF5A" opacity=".82"/>
+</svg>
