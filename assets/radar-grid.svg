@@ -1,0 +1,26 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pulse" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 450) rotate(90) scale(392)">
+      <stop stop-color="#00FFA3" stop-opacity=".56"/>
+      <stop offset=".42" stop-color="#16D6FF" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#7C3DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="450" y1="450" x2="775" y2="266" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FFA3" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#16D6FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="#06111F"/>
+  <circle cx="450" cy="450" r="392" fill="url(#pulse)"/>
+  <circle cx="450" cy="450" r="336" stroke="white" stroke-opacity=".1"/>
+  <circle cx="450" cy="450" r="252" stroke="white" stroke-opacity=".16"/>
+  <circle cx="450" cy="450" r="168" stroke="white" stroke-opacity=".18"/>
+  <circle cx="450" cy="450" r="84" stroke="white" stroke-opacity=".24"/>
+  <path d="M450 58v784M58 450h784M173 173l554 554M727 173 173 727" stroke="white" stroke-opacity=".09"/>
+  <path d="M450 450 804 198c48 68 71 152 63 235L450 450Z" fill="url(#sweep)"/>
+  <circle cx="639" cy="266" r="9" fill="#00FFA3"/>
+  <circle cx="712" cy="511" r="7" fill="#16D6FF"/>
+  <circle cx="346" cy="644" r="8" fill="#FFCF5A"/>
+  <circle cx="273" cy="326" r="6" fill="#7C3DFF"/>
+  <path d="M639 266c34 26 58 57 73 93M346 644c-40-28-66-64-79-109" stroke="white" stroke-opacity=".38" stroke-linecap="round" stroke-dasharray="9 15"/>
+</svg>
